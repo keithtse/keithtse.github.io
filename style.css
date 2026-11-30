@@ -15,3 +15,20 @@ h2 {
     border-bottom: 1px solid #ccc;
     padding-bottom: 8px;
 }
+
+nav {
+    background: #243447;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
